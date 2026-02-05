@@ -5,5 +5,6 @@
     "minAppVersion": "0.15.0",
     "description": "Configure vocabulary file path for Pot-App integration",
     "author": "Sun Maolin",
+    "authorUrl": "https://github.com/MaolinSun32",
     "isDesktopOnly": true
 }
