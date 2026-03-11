@@ -3,7 +3,7 @@
     "name": "Pot2Obsidian",
     "version": "1.0.0",
     "minAppVersion": "0.15.0",
-    "description": "Configure vocabulary file path for Pot-App integration",
+    "description": "Bridge Pot-App translation tool with your Obsidian vault. Automatically saves collected vocabulary as Spaced Repetition flashcards.",
     "author": "Sun Maolin",
     "authorUrl": "https://github.com/MaolinSun32",
     "isDesktopOnly": true
